@@ -46,11 +46,12 @@ sharpening my skills one challenge at a time.
 
 | Repo | Description |
 |------|-------------|
-| `bash-scripts` | Scripts built during labs and CTF challenges |
-| `cpeh-notes` | Study notes from the CPEH certification path |
-| `ctf-writeups` | My solutions and methodology for CTF challenges |
-| `pentest-cheatsheets` | Quick reference for every pentest phase |
-
+| `bash-scripts`        | Scripts built during labs and CTF challenges    |
+| `osint-toolkit`       | OSINT tools, scripts and notes for recon phases |
+| `pen-labs`            | Lab reports and scenarios from CPEH curriculum  |
+| `cpeh-notes`          | Study notes from the CPEH certification path    |
+| `ctf-writeups`        | My solutions and methodology for CTF challenges |
+| `pentest-cheatsheets` | Quick reference for every pentest phase         |
 ---
 
 ## 📫 Connect
